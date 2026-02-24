@@ -34,6 +34,7 @@ export class UsersController implements OnModuleInit {
 
   onModuleInit() {
     this.svc = this.grpc.getService<UserGrpcClient>("UserService");
+    console.log("User gRPC client initialized", this.svc);
   }
 
   @Post()

@@ -3,7 +3,7 @@ import { ClientsModule, Transport } from "@nestjs/microservices";
 import { join } from "path";
 import { UsersController } from "./user.getway-controller";
 
-const protoPath = join(__dirname, "../../packages/proto/user.proto");
+const protoPath = join(__dirname, "../../../packages/proto/user.proto");
 
 @Module({
   imports: [

@@ -5,7 +5,7 @@ import { AppModule } from "./app.module";
 
 async function bootstrap() {
   // IMPORTANT: this path matches your tree: apps/packages/proto/user.proto
-  const protoPath = join(__dirname, "../../packages/proto/user.proto");
+  const protoPath = join(__dirname, "../../../packages/proto/user.proto");
 
   const app = await NestFactory.createMicroservice<MicroserviceOptions>(
     AppModule,

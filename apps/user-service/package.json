@@ -1,5 +1,5 @@
 {
-  "name": "user-service",
+  "name": "@microservice/user-service",
   "version": "1.0.0",
   "description": "",
   "main": "dist/src/main",
