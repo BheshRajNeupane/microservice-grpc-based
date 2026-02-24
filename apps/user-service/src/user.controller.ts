@@ -26,6 +26,7 @@ export class UserGrpcController {
 
   @GrpcMethod("UserService", "ListUsers")
   listUsers() {
+    console.log("Listing users, current store state:", this.store);
     return { users: this.store.list() };
   }
 

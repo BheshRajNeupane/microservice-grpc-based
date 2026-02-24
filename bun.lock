@@ -4,6 +4,9 @@
   "workspaces": {
     "": {
       "name": "repo",
+      "dependencies": {
+        "@nestjs/common": "^11.1.14",
+      },
       "devDependencies": {
         "prettier": "^3.7.4",
         "turbo": "^2.8.7",
@@ -40,6 +43,22 @@
         "@types/react-dom": "19.2.2",
         "eslint": "^9.39.1",
         "typescript": "5.9.2",
+      },
+    },
+    "apps/order-service": {
+      "name": "@microservice/order-service",
+      "version": "1.0.0",
+      "dependencies": {
+        "@grpc/grpc-js": "^1.14.3",
+        "@grpc/proto-loader": "^0.8.0",
+        "@nestjs/common": "^11.1.14",
+        "@nestjs/microservices": "^11.1.14",
+        "crypto": "^1.0.1",
+        "rxjs": "^7.8.2",
+      },
+      "devDependencies": {
+        "@nestjs/core": "^11.1.14",
+        "@types/node": "^25.3.0",
       },
     },
     "apps/user-service": {
@@ -163,6 +182,8 @@
     "@js-sdsl/ordered-map": ["@js-sdsl/ordered-map@4.4.2", "", {}, "sha512-iUKgm52T8HOE/makSxjqoWhe95ZJA1/G1sYsGev2JDKUSS14KAgg1LHb+Ba+IPow0xflbnSkOsZcO08C7w1gYw=="],
 
     "@lukeed/csprng": ["@lukeed/csprng@1.1.0", "", {}, "sha512-Z7C/xXCiGWsg0KuKsHTKJxbWhpI3Vs5GwLfOean7MGyVFGqdRgBbAjOCh6u4bbjPc/8MJ2pZmK/0DLdCbivLDA=="],
+
+    "@microservice/order-service": ["@microservice/order-service@workspace:apps/order-service"],
 
     "@microservice/user-service": ["@microservice/user-service@workspace:apps/user-service"],
 

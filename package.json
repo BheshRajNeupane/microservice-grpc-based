@@ -20,5 +20,8 @@
   "workspaces": [
     "apps/*",
     "apps/packages/*"
-  ]
+  ],
+  "dependencies": {
+    "@nestjs/common": "^11.1.14"
+  }
 }
